@@ -1,0 +1,463 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth; /* Adicione isso aqui! */
+}
+.btn-global {
+    display: inline-block;
+    background-color: #f06529;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.btn-global:hover {
+    transform: translateY(-5px);
+    background-color: #d45520;
+}
+header {
+    width: 100%;
+    padding: 20px 40px;
+    position: fixed; /* Fixa o menu no topo */
+    top: 0;          /* Garante que cola no início da página */
+    left: 0;
+    z-index: 1000;   /* Garante que o menu fica por cima de outros elementos */
+    background-color: rgba(11, 15, 12, 0.9); /* Cor de fundo com leve transparência */
+    transition: background-color 0.3s ease;
+}
+main {
+    margin-top: 80px; /* altura do header */
+}
+
+body{
+    background-color: #0B0F0C;
+    color: #FFFFFF;
+    overflow-x: hidden;
+}
+
+nav a {
+  text-decoration: none;
+  color: #FFFFFF;  
+}
+
+#nav_logo{
+    font-size: 24px;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    gap: 10px;                     /* Espaço entre o ícone </> e o texto D.REIS */
+}
+
+
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px; /* Define um limite de largura */
+    margin: 0 auto;    /* Centraliza o container na tela */
+    width: 100%;
+    padding: 0 20px;
+}
+
+#nav_list {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+  justify-content:center ;
+}
+#home {
+    min-height: 100vh; /* Garante que a seção ocupe a tela toda */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 40px;
+    background-image: url('../img/Gemini_Generated_Image_kgx0b2kgx0b2kgx0.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.home-text h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.home-text h1 span {
+    color: #2965F1; /* Um verde para destacar a palavra 'clientes', ou a cor de sua preferência */
+}
+
+.home-text p {
+    font-size: 1.1rem;
+    color: #cccccc;
+    max-width: 500px;
+    margin-bottom: 35px;
+}
+
+/* Estilização dos Botões */
+.home-btn {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-secundario {
+    border: 2px solid #ffffff;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-secundario:hover {
+    background-color: white;
+    color: #0b0f0c;
+    transform: translateY(-3px);
+}
+.home-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    width: 100%;
+    gap: 40px; /* Espaço entre o texto e a imagem */
+}
+
+.home-text {
+    flex: 1; /* Ocupa metade do espaço */
+    text-align: left; /* Alinha o texto à esquerda como no exemplo */
+}
+
+.home-img {
+    flex: 1; /* Ocupa a outra metade */
+    display: flex;
+    justify-content: center;
+}
+
+.home-img img {
+    max-width: 100%; /* Garante que a imagem não ultrapasse o espaço */
+    height: auto;
+}
+#about {
+    width: 100%;
+    min-height: 100vh; /* Faz a seção ter, no mínimo, a altura total da tela */
+    display: flex;
+    align-items: center;    
+    justify-content: center; /* Centraliza o conteúdo verticalmente */
+    padding: 60px 20px; /* Espaçamento interno para não grudar nas bordas */
+    background-color: #212121; /* Mantém a cor de fundo do seu projeto */
+}
+
+.about-container {
+    max-width: 1200px; /* Largura máxima da seção */
+    width: 100%;
+    display: flex; /* Flexbox para colocar lado a lado */
+    align-items: center; /* Alinha verticalmente ao centro */
+    gap: 60px; /* Espaço entre a imagem e o texto */
+}
+
+.about-container h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.about-container p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: white;
+}
+
+.about-container p span {
+    color: #2965F1; /* Azul do CSS que você usou na home */
+    font-weight: 600;
+}
+
+.about-img {
+    flex: 1; /* Ocupa metade do espaço */
+    display: flex;
+    justify-content: center; /* Centraliza a imagem no seu espaço */
+}
+
+.about-img img {
+    max-width: 350px; /* Define um tamanho máximo para a foto */
+    width: 100%;
+    height: auto;
+    border-radius: 50%; /* Faz a foto ficar redonda. Remova se preferir quadrada */
+    border: 3px solid #0a0a0a; /* Adiciona uma borda na cor do destaque */
+    box-shadow: 0 0 20px rgba(41, 101, 241, 0.3); /* Adiciona um brilho suave */
+    object-fit: cover; /* Garante que a imagem preencha o círculo sem distorcer */
+}
+
+/* Estilo da área do Texto */
+.about-text {
+    flex: 1; /* Ocupa a outra metade */
+    text-align: left; /* Alinha o texto à esquerda */
+}
+
+.about-text h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.about-text p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #cccccc;
+}
+
+
+.destaque-azul {
+    color: #2965F1;
+    font-weight: 600;
+}
+.about-img, .about-text {
+    visibility: hidden;
+}
+#project {
+    min-height: 100vh;
+    width: 100%;
+    padding: 150px 0;
+    background-color: #FFFFFF;
+    color: #070707;
+   
+}
+.project-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto; /* centraliza */
+    padding: 0 20px; /* respiro lateral */
+}
+.project-text{
+   
+    text-align: center;
+}
+/* Container que organiza os 5 blocos */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px; /* Espaço entre os blocos */
+    padding: 20px 0;
+}
+.project-card {
+    width: 100%;
+    
+}
+.project-card img {
+    width: 100%;
+    height: 20px;
+    transition: transform 3s ease-in-out; 
+}
+
+
+.screen-wrapper {
+    width: 100%;
+    height: 300px; 
+    overflow: hidden; 
+    border-radius: 10px;
+    border: 1px solid #333;
+    background: #000;
+    cursor: pointer;
+}
+
+
+.scrolling-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 6s ease-in-out; /* Velocidade da rolagem */
+}
+
+
+.screen-wrapper:hover .scrolling-img {
+    transform: translateY(calc(-100% + 450px));
+}
+#service {
+    min-height: 80vh;
+    width: 100%;
+    background-color: #212121;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    padding: 100px 0px;
+
+}
+.service-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.service-card {
+    background: #2b2b2b;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+    border: 1px solid #333;
+}
+
+.service-card:hover {
+    border-color: #2965F1;
+    transform: translateY(-10px);
+}
+
+.service-card i {
+    font-size: 2.5rem;
+    color: #2965F1;
+    margin-bottom: 20px;
+}
+.service-card {
+    background: #161b17; /* Um cinza levemente mais claro que o fundo */
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #222;
+    transition: 0.3s ease;
+}
+
+.service-btn {
+    padding:50px;
+    gap: 20px;
+}
+
+
+
+#contact {
+    padding: 100px 40px;
+    background-color: #0B0F0C;
+    display: flex;
+    justify-content: center;
+    margin: 100px 0;
+}
+
+.contact-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.contact-text {
+    flex: 1.2; /* Dá um pouco mais de espaço para o texto */
+}
+
+.contact-text h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.contact-text p {
+    color: #cccccc;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.benefits-list {
+    list-style: none;
+}
+
+.benefits-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.benefits-list i {
+    color: #2965F1; /* Azul de destaque */
+}
+
+.contact-card {
+    flex: 1;
+    background: #161b17; /* Cinza levemente mais claro */
+    padding: 60px 40px;
+    border-radius: 20px;
+    border: 1px solid #2965f150; /* Borda sutil azul */
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.whatsapp-sub {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.social-icons {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-icons i {
+    font-size: 1.8rem;
+    color: #2965F1;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    color: white;
+    transform: translateY(-5px);
+}
+
+
+@media (max-width: 768px) {
+
+    .service-container {
+        padding: 0 20px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr; /* 1 coluna no celular */
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+
+    .service-text h2 {
+        font-size: 1.8rem;
+    }
+
+    .service-text p {
+        font-size: 1rem;
+    }
+
+    .service-btn {
+        margin-top: 30px;
+    }
+
+}
+@media (max-width: 480px) {
+    .btn1 {
+        width: 100%;
+        text-align: center;
+    }
+}
+@media (max-width: 768px) {
+    #nav_list {
+        display: none;
+    }
+}
